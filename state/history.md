@@ -11,3 +11,4 @@
 | 2026-11-17T03:38:12+00:00 | 结束 | 1701745153 | MAJOR ORDER |  |
 | 2026-11-17T21:39:03+00:00 | 新 MO | 2890701424 | MAJOR ORDER | Hold the planet chosen for construction of the Center for Mental Clarity and kill Voteless to catalyze research into innovative SEAF mental health treatments.；目 |
 | 2026-11-21T17:16:26+00:00 | 结束 | 2890701424 | MAJOR ORDER |  |
+| 2026-11-21T22:59:46+00:00 | 新 MO | 1278711574 | MAJOR ORDER | Eliminate the mandated amount of Troopers, Factory Striders, Terminids, and Bile Spewers to collect raw materials for neural implant production.；奖励 45 勋章 |
