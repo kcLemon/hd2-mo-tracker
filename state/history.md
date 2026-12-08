@@ -19,3 +19,5 @@
 | 2026-12-04T16:49:19+00:00 | 结束 | 2446177962 | MAJOR ORDER |  |
 | 2026-12-07T14:58:11+00:00 | 结束 | 2062577508 | MAJOR ORDER |  |
 | 2026-12-08T04:11:52+00:00 | 新 MO | 2062577508 | MAJOR ORDER | Kill Voteless, Fleshmobs and Crushers and repel Illuminate attacks to sustain the SEAF advance.；奖励 35 勋章 |
+| 2026-12-08T16:28:56+00:00 | 新 MO | 3705693027 | MAJOR ORDER | Hold one of the three designated planets in order to defend its citizens, and establish a vital stronghold of Managed Democracy against this surprise Automaton  |
+| 2026-12-08T16:28:56+00:00 | 结束 | 2062577508 | MAJOR ORDER |  |
