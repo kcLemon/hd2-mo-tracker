@@ -18,3 +18,4 @@
 | 2026-12-04T16:49:19+00:00 | 新 MO | 2062577508 | MAJOR ORDER | Kill Voteless, Fleshmobs and Crushers and repel Illuminate attacks to sustain the SEAF advance.；目标 112,500,000（当前 168）；奖励 35 勋章；截止 2026-12-07T16:44:14.139896Z |
 | 2026-12-04T16:49:19+00:00 | 结束 | 2446177962 | MAJOR ORDER |  |
 | 2026-12-07T14:58:11+00:00 | 结束 | 2062577508 | MAJOR ORDER |  |
+| 2026-12-08T04:11:52+00:00 | 新 MO | 2062577508 | MAJOR ORDER | Kill Voteless, Fleshmobs and Crushers and repel Illuminate attacks to sustain the SEAF advance.；奖励 35 勋章 |
