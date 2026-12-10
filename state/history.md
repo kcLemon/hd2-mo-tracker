@@ -21,3 +21,5 @@
 | 2026-12-08T04:11:52+00:00 | 新 MO | 2062577508 | MAJOR ORDER | Kill Voteless, Fleshmobs and Crushers and repel Illuminate attacks to sustain the SEAF advance.；奖励 35 勋章 |
 | 2026-12-08T16:28:56+00:00 | 新 MO | 3705693027 | MAJOR ORDER | Hold one of the three designated planets in order to defend its citizens, and establish a vital stronghold of Managed Democracy against this surprise Automaton  |
 | 2026-12-08T16:28:56+00:00 | 结束 | 2062577508 | MAJOR ORDER |  |
+| 2026-12-10T23:56:37+00:00 | 新 MO | 1718331013 | MAJOR ORDER | Hold one of two designated planets in order to impede the Automaton Armada’s route to Emeria, or liberate a recently-fallen world in order to save innocent citi |
+| 2026-12-10T23:56:37+00:00 | 结束 | 3705693027 | MAJOR ORDER |  |
