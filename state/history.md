@@ -26,3 +26,4 @@
 | 2026-12-15T16:36:58+00:00 | 新 MO | 2806738706 | MAJOR ORDER | Hold Emeria and complete the required number of missions on worlds unlawfully stolen by Automatons in order to destroy the enemy armada and decisively end their |
 | 2026-12-15T16:36:58+00:00 | 结束 | 1718331013 | MAJOR ORDER |  |
 | 2026-12-21T12:52:37+00:00 | 结束 | 2806738706 | MAJOR ORDER |  |
+| 2026-12-22T19:03:32+00:00 | 新 MO | 157359738 | MAJOR ORDER | Reach and hold the designated planets in order to secure construction of production bays for the new Buzzard Bomber and its specialized anti-Tyranny payloads.；目 |
