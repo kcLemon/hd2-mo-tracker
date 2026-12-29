@@ -29,3 +29,5 @@
 | 2026-12-22T19:03:32+00:00 | 新 MO | 157359738 | MAJOR ORDER | Reach and hold the designated planets in order to secure construction of production bays for the new Buzzard Bomber and its specialized anti-Tyranny payloads.；目 |
 | 2026-12-25T22:41:03+00:00 | 结束 | 157359738 | MAJOR ORDER |  |
 | 2026-12-26T20:43:43+00:00 | 新 MO | 3805499761 | MAJOR ORDER | Complete Missions on the designated planet in order to sabotage Automaton Armada logistics and immediately reduce Buzzard cooldowns, and liberate the specified  |
+| 2026-12-29T22:39:08+00:00 | 新 MO | 3487111600 | MAJOR ORDER | Liberate one of the designated planets in order to procure critical payload reserves and enable fleetwide Buzzard Bomber deployment. The planet secured will det |
+| 2026-12-29T22:39:08+00:00 | 结束 | 3805499761 | MAJOR ORDER |  |
